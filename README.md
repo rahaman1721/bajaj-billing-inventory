@@ -1,3 +1,7 @@
+<div align="center">
+  <img src="assets/animated-banner.svg" width="100%" alt="Bajaj Dealership Inventory &amp; Billing" />
+</div>
+
 # 📱 Inventory & Billing Mobile Application — Automotive Dealership & Service ERP
 
 <div align="center">
