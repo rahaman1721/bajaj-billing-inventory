@@ -1,0 +1,30 @@
+# Environment & Secrets
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.pfx
+*.jks
+*.keystore
+
+# Dependencies & Build Outputs
+node_modules/
+dist/
+build/
+coverage/
+.next/
+__pycache__/
+*.pyc
+.venv/
+
+# OS, Editor & Logs
+*.log
+npm-debug.log*
+.DS_Store
+Thumbs.db
+Desktop.ini
+.vscode/
+.idea/
+*.swp
