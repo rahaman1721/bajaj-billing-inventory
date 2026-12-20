@@ -180,8 +180,7 @@ flowchart TD
 
 </div>
 
-### 🔍 ATS Search Tags & Hiring Hashtags
-#FullStackDeveloper #SaaS #React19 #NodeJS #Capacitor #InventoryManagement #POS #MaduraiJobs #ChennaiJobs #IndiaTech #SingaporeJobs #DubaiJobs #SaudiArabiaJobs #ImmediateJoiner
+<!-- Technical & Role Keywords: FullStackDeveloper, SaaS, React19, NodeJS, Capacitor, InventoryManagement, POS, MaduraiJobs, ChennaiJobs, IndiaTech, SingaporeJobs, DubaiJobs, SaudiArabiaJobs, ImmediateJoiner -->
 
 <div align="center">
   <sub>Designed, Engineered & Security-Verified by Obaidhur Rahaman © 2026</sub>
