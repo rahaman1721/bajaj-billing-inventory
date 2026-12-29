@@ -1,0 +1,21 @@
+{
+  "domain": "Indian GST Wholesale & Retail Invoice State Machine",
+  "taxRegime": "CGST+SGST / IGST",
+  "gstRatesPercent": [0, 5, 12, 18, 28],
+  "initialState": "draft",
+  "terminalStates": ["settled", "cancelled", "credit_note_issued"],
+  "transitions": {
+    "draft": ["issued", "cancelled"],
+    "issued": ["partially_paid", "settled", "overdue", "credit_note_issued"],
+    "partially_paid": ["settled", "overdue", "credit_note_issued"],
+    "overdue": ["partially_paid", "settled", "credit_note_issued"],
+    "settled": ["credit_note_issued"],
+    "cancelled": [],
+    "credit_note_issued": []
+  },
+  "invariants": [
+    "Intra-state invoices must split tax equally into CGST and SGST.",
+    "Inter-state invoices apply full rate as IGST.",
+    "Settled invoices remain immutable; adjustments require issuing a credit_note_issued ledger entry."
+  ]
+}
